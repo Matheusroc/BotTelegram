@@ -1,4 +1,5 @@
 import asyncio
+import os
 import telegram
 import logging
 from telegram import Update, PhotoSize
@@ -87,7 +88,7 @@ async def reply(update, context):
 
 
 if __name__ == '__main__':
-    application = Application.builder().token('6149861753:AAGWyyBCofJU3jYKCDUNGT-EyaxxT6hdA2g').build()
+    application = Application.builder().token(os.environ["TELEGRAM_BOT_TOKEN"]).build()
 
 
     #########################

@@ -15,7 +15,7 @@ Explicação geral:
                 # Aqui esta transformando o application no nome do Bot, ex: Se eu falar o Matheus manda um "oi",
                 Seria,applia=cation mande um oi
                 ⌈ 
-                application = Application.builder().token('6149861753:AAGWyyBCofJU3jYKCDUNGT-EyaxxT6hdA2g').build() 
+                application = Application.builder().token(os.environ["TELEGRAM_BOT_TOKEN"]).build() 
                 ⌋
             
 
