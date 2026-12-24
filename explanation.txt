@@ -28,9 +28,9 @@ Explicação geral:
 
                 #
                 ⌈
-                    # Entre 'tabela' é comando(é o que ele digita), e o do lado é a função(chamar a função)
-                    tabela_handler = CommandHandler('tabela', tabela)
-                    application.add_handler(tabela_handler) 
+                    # Entre 'utils' é comando(é o que ele digita), e o do lado é a função(chamar a função)
+                    utils_handler = CommandHandler('utils', utils)
+                    application.add_handler(utils_handler) 
                 ⌋
 
 
@@ -41,29 +41,6 @@ Explicação geral:
 
             ◞
 
-    ◦ tabela (./tabela):
-        Envia uma tabela de videos e sobre o assunto do video que temos
-
-            ◜
-
-                # Envia um texto com oque esta escrito ali e quando colocamos entre 
-                3 (""") eu posso dar um enter que na menssagem ele fica com o enter tabm
-                
-                ⌈
-                    async def tabela(update: Update, context: ContextTypes.DEFAULT_TYPE):
-                        await context.bot.send_message(
-                            chat_id=update.effective_chat.id,
-                            text="""Atualmente temos cursos de:
-                            /V1 | ???
-                            /V2 | ???
-                            /V3 | ???
-                            /V4 | ???
-                            /V5 | ???
-                            """
-                    )
-                ⌋
-
-            ◞
         ◦ Extras (./Extras):
         Explicação do arquivo geral
 
